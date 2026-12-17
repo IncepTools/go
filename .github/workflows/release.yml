@@ -41,7 +41,7 @@ jobs:
 
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
-          go-version: "1.26.10"
+          go-version: "1.26.12"
           cache: true
 
       # Never publish a tag that does not pass its own tests. A release is
@@ -81,7 +81,7 @@ jobs:
     steps:
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
-          go-version: "1.26.10"
+          go-version: "1.26.12"
       - name: Warm the module proxy
         run: |
           GOPROXY=proxy.golang.org \

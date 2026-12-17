@@ -1,8 +1,80 @@
-# Documentation
+---
+hide:
+  - navigation
+---
 
-The [README](https://github.com/IncepTools/go#readme) is the tour. These go deeper, and each one explains
-the reasoning as much as the API — a convention whose reason nobody remembers
-is a convention that gets dropped the first time it is inconvenient.
+# inceptools for Go
+
+**An opinionated application framework for Go services.**
+
+Modules, dependency injection, guards, interceptors, typed errors, structured
+observability, a scoped data layer, scheduling, caching, locks, idempotency and
+a transactional outbox — plus a CLI that scaffolds all of it, migrates your
+database, and then checks you kept to it.
+
+[First steps :material-arrow-right:](first-steps.md){ .md-button .md-button--primary }
+[Introduction](introduction.md){ .md-button }
+
+---
+
+<div class="grid cards" markdown>
+
+-   :material-rocket-launch: **First steps**
+
+    ---
+
+    From `go mod init` to a running service with one resource.
+
+    [:material-arrow-right: Start building](first-steps.md)
+
+-   :material-cube-outline: **Modules and DI**
+
+    ---
+
+    Apps, modules, the two-phase descriptor, and the container behind them.
+
+    [:material-arrow-right: Modules](modules.md) · [Providers](providers.md)
+
+-   :material-web: **HTTP pipeline**
+
+    ---
+
+    Controllers, middleware, guards, interceptors, pipes and exception filters.
+
+    [:material-arrow-right: Controllers](controllers.md)
+
+-   :material-database: **Data**
+
+    ---
+
+    The scoped repository, migrations across five dialects, pagination.
+
+    [:material-arrow-right: Database](database.md)
+
+-   :material-chart-timeline-variant: **Observability**
+
+    ---
+
+    OpenTelemetry traces and metrics on every request, job, queue and event.
+
+    [:material-arrow-right: Telemetry](telemetry.md)
+
+-   :material-console: **The icpt CLI**
+
+    ---
+
+    Scaffold, lint, dump routes, doctor and migrate.
+
+    [:material-arrow-right: CLI reference](cli.md)
+
+</div>
+
+---
+
+These pages go deeper than the [README](https://github.com/IncepTools/go#readme),
+and each explains the reasoning as much as the API — a convention whose reason
+nobody remembers is a convention that gets dropped the first time it is
+inconvenient.
 
 ## Choose a path
 

@@ -209,4 +209,4 @@ with another's and return them somebody else's response body.
 
 ## Reporting a problem in the framework
 
-See [SECURITY.md](../SECURITY.md). Not a public issue.
+See [SECURITY.md](https://github.com/IncepTools/go/blob/main/SECURITY.md). Not a public issue.

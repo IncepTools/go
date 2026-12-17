@@ -162,4 +162,4 @@ the [outbox](outbox.md) is how work gets into one without losing it.
 
 - [Distributed locks](locks.md) · [Lifecycle](lifecycle.md)
 
-The dedicated runnable example is [`examples/scheduling`](../examples/scheduling).
+The dedicated runnable example is [`examples/scheduling`](https://github.com/IncepTools/go/tree/main/examples/scheduling).

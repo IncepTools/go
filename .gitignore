@@ -28,3 +28,6 @@ coverage.*
 
 # Runtime config written by the serverless example at examples/quotes.json.
 /examples/quotes.json
+
+# MkDocs build output.
+site/

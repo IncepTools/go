@@ -67,7 +67,7 @@ scope must come from each invocation's context.
 
 ## A runnable version
 
-[`examples/serverless`](../examples/serverless) is this page as working code:
+[`examples/serverless`](https://github.com/IncepTools/go/tree/main/examples/serverless) is this page as working code:
 one application hosted through `http.Handler`, with `Prepare` on the cold
 start and `Reload` in place of `SIGHUP`. It uses `net/http` rather than Lambda
 so it runs with no AWS dependency; the adapter is a four-line swap.

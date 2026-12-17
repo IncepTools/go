@@ -1,0 +1,111 @@
+site_name: inceptools
+site_description: An opinionated application framework for Go services.
+site_url: https://inceptools.github.io/go/
+repo_url: https://github.com/IncepTools/go
+repo_name: IncepTools/go
+edit_uri: edit/main/docs/
+copyright: Apache-2.0 &middot; IncepTools, sponsored by DataDack
+
+docs_dir: docs
+
+theme:
+  name: material
+  logo: assets/logo.svg
+  favicon: assets/favicon.png
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: Light mode }
+
+extra_css:
+  - assets/brand.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/IncepTools
+      name: IncepTools on GitHub
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: { alternate_style: true }
+
+plugins:
+  - search
+
+validation:
+  links:
+    absolute_links: info
+    unrecognized_links: warn
+
+nav:
+  - Home: README.md
+  - Getting started:
+      - Introduction: introduction.md
+      - First steps: first-steps.md
+      - Architecture: architecture.md
+      - Project configuration: project-config.md
+  - HTTP:
+      - Controllers and routes: controllers.md
+      - Middleware: middleware.md
+      - Guards: guards.md
+      - Interceptors: interceptors.md
+      - Pipes and parameters: pipes.md
+      - Exception filters: exception-filters.md
+      - Validation: validation.md
+      - Pagination: pagination.md
+      - Server-sent events: sse.md
+      - Webhooks: webhooks.md
+  - Fundamentals:
+      - Modules: modules.md
+      - Providers and injection: providers.md
+      - Configuration: configuration.md
+      - Lifecycle: lifecycle.md
+      - Logging: logging.md
+      - Telemetry: telemetry.md
+      - Health checks: health-checks.md
+      - Testing: testing.md
+      - Security: security.md
+  - Data:
+      - The scoped repository: database.md
+      - Migrations: migrations.md
+      - Idempotency: idempotency.md
+      - The transactional outbox: outbox.md
+  - Techniques:
+      - Events: events.md
+      - The event emitter: event-emitter.md
+      - Task scheduling: task-scheduling.md
+      - Queues: queues.md
+      - Caching: caching.md
+      - Locks: locks.md
+      - Resilience: resilience.md
+  - Deploying:
+      - Serverless: serverless.md
+  - Tooling:
+      - The icpt CLI: cli.md

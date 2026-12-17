@@ -1,6 +1,6 @@
 # Documentation
 
-The [README](../README.md) is the tour. These go deeper, and each one explains
+The [README](https://github.com/IncepTools/go#readme) is the tour. These go deeper, and each one explains
 the reasoning as much as the API — a convention whose reason nobody remembers
 is a convention that gets dropped the first time it is inconvenient.
 
